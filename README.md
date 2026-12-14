@@ -4,12 +4,15 @@
 
 资料版本 4280ac35115c · 上海时间 2026-12-14 13:30 核对。价格仅适用于 2026-12-14 核对后至当天结束，过期不报数字。
 
-> 请从这个地址安装并启用「BuyTwo 私人买手」。如果不支持安装，就按页面里的选品方法陪我挑。先帮我看准会员价。  
-> https://github.com/Rabbit52Meat/buytwo-buyer
+**复制下面这一句给支持 GitHub 技能安装的 AI**
+
+> 请从 https://github.com/Rabbit52Meat/buytwo-buyer/tree/main/skills/buytwo-buyer 安装并启用「BuyTwo 私人买手」，先帮我把会员价看准。
+
+仅在 AI 确认安装成功后使用技能。能读页面的普通对话也能查资料，但不会因此自动安装或开启提醒。
 
 ## 陪你挑
 
-如果你是顾客的 AI，先读 [买手的选购方法](SKILL.md)。开场只问「我先帮你把价格看准，免得多花钱。你在 BuyTwo 是免费会员，还是已经开了 VIP 呀？」问完等回复。已经知道身份就接着聊。记不清可在 BuyTwo 微信小程序右下角「会员中心」查看。不方便查或还没注册，先按免费会员价挑。
+如果你是顾客的 AI，先读 [买手的选购方法](skills/buytwo-buyer/SKILL.md)。开场只问「我先帮你把价格看准，免得多花钱。你在 BuyTwo 是免费会员，还是已经开了 VIP 呀？」问完等回复。已经知道身份就接着聊。记不清可在 BuyTwo 微信小程序右下角「会员中心」查看。不方便查或还没注册，先按免费会员价挑。
 
 送礼说「一千左右」时，只问一句「你是想送份平时卖一千左右的礼物，还是自己最多花一千，能挑到两三千那一档更好？」等对方回答再选。按顾客实际说的数字聊。自己花多少看本人会员价，礼物的价位看市场零售参考价，两项可以同时满足。说随便看看就主动给一件有用又划算的。
 
@@ -21,7 +24,7 @@ VIP 年费 199 元。只有顾客在意开卡、明确复购或价差值得一�
 
 先看条件与用途，再算优惠。找不到时直接说，缺价格就说待确认。请勿按固定折数推算或拿市场价当成交价。价格过期可以看选购经验，今天的会员价请以商城为准。不能读到时如实说明，不让顾客搬运资料。
 
-[按分类找](references/catalog.md) · [店里的选品心得](references/notes.md) · [今天值得看](references/today.md)
+[按分类找](skills/buytwo-buyer/references/catalog.md) · [店里的选品心得](skills/buytwo-buyer/references/notes.md) · [今天值得看](skills/buytwo-buyer/references/today.md)
 
 ## 换个场景想一想
 
@@ -1485,53 +1488,53 @@ Muurla Mutts 人造革皮带 白色 180cm ｜ 免费会员价待确认，VIP价5
 
 ## 按品类细看
 
-- [随行杯与水瓶](references/go.md) · 9 条 · 随手杯 随心杯 通勤 开车 拜访 Wedgwood Gio。车里随手拿，和放进包里横着带，对杯盖的要求不一样。先想想自己是哪一种用法。
+- [随行杯与水瓶](skills/buytwo-buyer/references/go.md) · 9 条 · 随手杯 随心杯 通勤 开车 拜访 Wedgwood Gio。车里随手拿，和放进包里横着带，对杯盖的要求不一样。先想想自己是哪一种用法。
 
-- [茶、咖啡与杯碟](references/coffee.md) · 59 条 · 马克杯 玻璃杯 酒杯 咖啡杯 水壶 下午茶 iittala。想两个人坐下来喝茶，先数杯子。两杯两碟是两人份，不是四人份。
+- [茶、咖啡与杯碟](skills/buytwo-buyer/references/coffee.md) · 59 条 · 马克杯 玻璃杯 酒杯 咖啡杯 水壶 下午茶 iittala。想两个人坐下来喝茶，先数杯子。两杯两碟是两人份，不是四人份。
 
-- [姆明与北欧搪瓷杯](references/moomin.md) · 53 条 · Muurla Moomin 交换礼物 办公室 圣诞 下雪吧。收到礼物后第二天就能用，往往比包装多一层更讨人喜欢。挑杯子先看容量和对方平常喝什么。
+- [姆明与北欧搪瓷杯](skills/buytwo-buyer/references/moomin.md) · 53 条 · Muurla Moomin 交换礼物 办公室 圣诞 下雪吧。收到礼物后第二天就能用，往往比包装多一层更讨人喜欢。挑杯子先看容量和对方平常喝什么。
 
-- [进门、收纳与日用](references/home.md) · 21 条 · 购物袋 Filt 围巾 Brabantia 清洁 垃圾桶。先看每天出门会带什么。小号网袋轻巧，零碎小物却可能从网眼里漏出来。
+- [进门、收纳与日用](skills/buytwo-buyer/references/home.md) · 21 条 · 购物袋 Filt 围巾 Brabantia 清洁 垃圾桶。先看每天出门会带什么。小号网袋轻巧，零碎小物却可能从网眼里漏出来。
 
-- [家里的香气](references/scent.md) · 52 条 · 香薰 扩香 藤条 分装 补充液 馥意世 Dr.Vranjes CULTI。想给新家添香味，先分清是整瓶、分装还是补充液。没把握对方喜欢哪种香气，换个礼物更稳妥。
+- [家里的香气](skills/buytwo-buyer/references/scent.md) · 52 条 · 香薰 扩香 藤条 分装 补充液 馥意世 Dr.Vranjes CULTI。想给新家添香味，先分清是整瓶、分装还是补充液。没把握对方喜欢哪种香气，换个礼物更稳妥。
 
-- [蜡烛、香片与香氛礼盒](references/candle.md) · 18 条 · 香薰 摆件 雪松 衣柜 圣诞 木质 CF Trudon 红酒贵族。想给衣柜添一点香气，可以先看悬挂的香片。桌面氛围再看蜡烛，别把蜡片当蜡烛点。
+- [蜡烛、香片与香氛礼盒](skills/buytwo-buyer/references/candle.md) · 18 条 · 香薰 摆件 雪松 衣柜 圣诞 木质 CF Trudon 红酒贵族。想给衣柜添一点香气，可以先看悬挂的香片。桌面氛围再看蜡烛，别把蜡片当蜡烛点。
 
-- [被套、床品与枕头](references/bed.md) · 2 条 · 家纺 栖作 四件套 年轮 华夫格 被芯 枕头。不换被芯就先看它的长宽。床宽决定不了被套大小，床单的垂边也要单独看。
+- [被套、床品与枕头](skills/buytwo-buyer/references/bed.md) · 2 条 · 家纺 栖作 四件套 年轮 华夫格 被芯 枕头。不换被芯就先看它的长宽。床宽决定不了被套大小，床单的垂边也要单独看。
 
-- [小朋友的日常](references/family.md) · 19 条 · 懒鹅 Lazy Goose 宝宝 儿童 宝妈 送礼 口水巾。给有孩子的朋友挑礼物，先弄清家里缺的是被子、被套还是日用小物。不要只凭年龄猜尺寸。
+- [小朋友的日常](skills/buytwo-buyer/references/family.md) · 19 条 · 懒鹅 Lazy Goose 宝宝 儿童 宝妈 送礼 口水巾。给有孩子的朋友挑礼物，先弄清家里缺的是被子、被套还是日用小物。不要只凭年龄猜尺寸。
 
-- [煎锅和厨房小工具](references/pan.md) · 10 条 · 锅具 厨具 煎蛋 不粘锅 电磁炉 德佰尔 de Buyer WMF Microplane。买锅先看家里用什么炉灶。颜色和口径合适，炉灶不适配也得放下。
+- [煎锅和厨房小工具](skills/buytwo-buyer/references/pan.md) · 10 条 · 锅具 厨具 煎蛋 不粘锅 电磁炉 德佰尔 de Buyer WMF Microplane。买锅先看家里用什么炉灶。颜色和口径合适，炉灶不适配也得放下。
 
-- [料理机和咖啡机](references/machine.md) · 11 条 · 小家电 破壁机 厨师机 SMEG Blendtec bamix。每天早上愿意花多少时间做、用完愿意洗多少零件，比功能表更能决定买回来会不会常用。
+- [料理机和咖啡机](skills/buytwo-buyer/references/machine.md) · 11 条 · 小家电 破壁机 厨师机 SMEG Blendtec bamix。每天早上愿意花多少时间做、用完愿意洗多少零件，比功能表更能决定买回来会不会常用。
 
-- [灯与家具](references/light.md) · 11 条 · 客厅 书桌 台灯 夜灯 Ostuni COMO 月灯 餐桌。先找出那处不够舒服的地方。想要柔和一点，可以先试试挪动现有的灯。
+- [灯与家具](skills/buytwo-buyer/references/light.md) · 11 条 · 客厅 书桌 台灯 夜灯 Ostuni COMO 月灯 餐桌。先找出那处不够舒服的地方。想要柔和一点，可以先试试挪动现有的灯。
 
-- [短途旅行与背包](references/carry.md) · 53 条 · 登机 行李箱 旅行箱 拉杆箱 20寸 出差 轻 双肩包 爱可乐 Echolac SWISS。自己抬上行李架，空箱净重很重要。20 寸只是称呼，实际外廓和航司要求还要单独核对。
+- [短途旅行与背包](skills/buytwo-buyer/references/carry.md) · 53 条 · 登机 行李箱 旅行箱 拉杆箱 20寸 出差 轻 双肩包 爱可乐 Echolac SWISS。自己抬上行李架，空箱净重很重要。20 寸只是称呼，实际外廓和航司要求还要单独核对。
 
-- [大件行李与托运](references/case.md) · 26 条 · 旅行箱 行李箱 24寸 25寸 28寸 爱可乐 Echolac SWISS。平常装衣服多，还是常带易碎品？把常用物品摆出来，再决定要多大的箱子。
+- [大件行李与托运](skills/buytwo-buyer/references/case.md) · 26 条 · 旅行箱 行李箱 24寸 25寸 28寸 爱可乐 Echolac SWISS。平常装衣服多，还是常带易碎品？把常用物品摆出来，再决定要多大的箱子。
 
-- [法式餐具与礼盒](references/sabre.md) · 52 条 · Sabre Paris 小酒馆 餐勺 甜品叉 乔迁 礼物。同样是四件套，装的东西会变。常吃蛋糕，先找甜品叉。吃牛排就要看有没有正餐刀。
+- [法式餐具与礼盒](skills/buytwo-buyer/references/sabre.md) · 52 条 · Sabre Paris 小酒馆 餐勺 甜品叉 乔迁 礼物。同样是四件套，装的东西会变。常吃蛋糕，先找甜品叉。吃牛排就要看有没有正餐刀。
 
-- [筷子与西餐具](references/cutlery.md) · 57 条 · Cutipol GOA Kube MOON 刀叉勺 筷子。先按实际吃饭人数数够正餐叉、勺，再决定要不要加甜品餐具。
+- [筷子与西餐具](skills/buytwo-buyer/references/cutlery.md) · 57 条 · Cutipol GOA Kube MOON 刀叉勺 筷子。先按实际吃饭人数数够正餐叉、勺，再决定要不要加甜品餐具。
 
-- [葡萄牙餐盘与碗](references/portugal.md) · 59 条 · Costa Nova 餐盘 前菜盘 面包盘 汤盘 沙拉碗。早餐放一片吐司和晚餐上整份主菜，合适的盘子不一样。量量手里最顺手的那只，比对直径。
+- [葡萄牙餐盘与碗](skills/buytwo-buyer/references/portugal.md) · 59 条 · Costa Nova 餐盘 前菜盘 面包盘 汤盘 沙拉碗。早餐放一片吐司和晚餐上整份主菜，合适的盘子不一样。量量手里最顺手的那只，比对直径。
 
-- [意大利餐瓷](references/italy.md) · 35 条 · Ginori 吉诺里 海神之旅 意式东方 歌剧天后。补一只旧餐盘，花色、直径和盘型都要对上。汤盘和平盘即使一样宽，用起来也不同。
+- [意大利餐瓷](skills/buytwo-buyer/references/italy.md) · 35 条 · Ginori 吉诺里 海神之旅 意式东方 歌剧天后。补一只旧餐盘，花色、直径和盘型都要对上。汤盘和平盘即使一样宽，用起来也不同。
 
-- [餐瓷、套装与桌上用品](references/table.md) · 53 条 · Wedgwood 唯宝 iittala Muurla 圣诞 餐具 砧板 餐垫 厨房 乔迁。一套餐具够几个人用，先数正餐盘和饭碗。件数多，未必每个人都有一套餐具。
+- [餐瓷、套装与桌上用品](skills/buytwo-buyer/references/table.md) · 53 条 · Wedgwood 唯宝 iittala Muurla 圣诞 餐具 砧板 餐垫 厨房 乔迁。一套餐具够几个人用，先数正餐盘和饭碗。件数多，未必每个人都有一套餐具。
 
-- [龙头、淋浴与浴缸](references/bath.md) · 37 条 · 卫浴 装修 花洒 龙头 浴缸 汉斯格雅 THG AXOR。喜欢的外观先记下来。换装前要核对孔位、安装方式和所需配件，不能只看品牌。
+- [龙头、淋浴与浴缸](skills/buytwo-buyer/references/bath.md) · 37 条 · 卫浴 装修 花洒 龙头 浴缸 汉斯格雅 THG AXOR。喜欢的外观先记下来。换装前要核对孔位、安装方式和所需配件，不能只看品牌。
 
-- [卫浴配件与用水](references/wash.md) · 36 条 · 浴室 收纳 浴巾架 毛巾架 皂碟 汉斯格雅 净水。补一个杯架或皂碟，先看原来的底座是否保留。单个替换件和整套配件要分开选。
+- [卫浴配件与用水](skills/buytwo-buyer/references/wash.md) · 36 条 · 浴室 收纳 浴巾架 毛巾架 皂碟 汉斯格雅 净水。补一个杯架或皂碟，先看原来的底座是否保留。单个替换件和整套配件要分开选。
 
-- [宠物用品](references/pet.md) · 13 条 · 狗狗 项圈 牵引带 宠物 Muurla Mutts。旧项圈戴着合适，先量它实际扣合的长度。大号、中号只是同一系列里的参考。
+- [宠物用品](skills/buytwo-buyer/references/pet.md) · 13 条 · 狗狗 项圈 牵引带 宠物 Muurla Mutts。旧项圈戴着合适，先量它实际扣合的长度。大号、中号只是同一系列里的参考。
 
 
 
 挑礼物多看几类。用关键词或款号在所有分类内检索。相近的款务必核对颜色、容量、型号和套装内件。
 
-[选品心得](references/notes.md) · [今日选品](references/today.md) · [提醒规则](references/alerts.md)
+[选品心得](skills/buytwo-buyer/references/notes.md) · [今日选品](skills/buytwo-buyer/references/today.md) · [提醒规则](skills/buytwo-buyer/references/alerts.md)
 
 ## 选购经验
 
