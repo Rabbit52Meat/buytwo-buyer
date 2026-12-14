@@ -1,0 +1,4 @@
+interface:
+  display_name: "BuyTwo 私人买手"
+  short_description: "按你的会员价和心意挑全店好物，算清价差，帮你挑到合适的礼物"
+  default_prompt: "请用 $buytwo-buyer 帮我在 BuyTwo 挑一件真正用得上的好东西。"
