@@ -10,15 +10,15 @@
 
 ## 随行杯与水瓶
 
-- WEDGWOOD 金粉年华随行杯350ml ｜ 免费待核 VIP待核 参考319 ｜ https://wynnw-66.pospal.cn/m#/details/35377458
+- WEDGWOOD 金粉年华随行杯350ml。这款盖型待确认，不能凭同系列推断 ｜ 免费待核 VIP待核 参考319 ｜ https://wynnw-66.pospal.cn/m#/details/35377458
 - WEDGWOOD 金粉年华随行杯350ml-螺旋盖 350ml，单只装 · 型号 1087657。装饮品时直立携带 ｜ 免费待核 VIP待核 参考319 ｜ https://wynnw-66.pospal.cn/m#/details/37494944
 - WEDGWOOD 野草莓随行杯350ml-螺旋盖 350ml，单只装 · 型号 1087659。装饮品时直立携带 ｜ 免费待核 VIP待核 参考319 ｜ https://wynnw-66.pospal.cn/m#/details/37494951
-- WEDGWOOD 臻爱系列随行杯350ml-爱琴蓝 350ml，单只装 · 型号 1087562。装饮品时直立携带 ｜ 免费待核 VIP待核 参考329 ｜ https://wynnw-66.pospal.cn/m#/details/37494954
+- WEDGWOOD 臻爱系列随行杯350ml-爱琴蓝 350ml，单只装 · 型号 1087562。装饮品时直立携带。这款盖型待确认，不能凭同系列推断 ｜ 免费待核 VIP待核 参考329 ｜ https://wynnw-66.pospal.cn/m#/details/37494954
 - Wedgwood Gio 蓝调几何随行杯350ml-螺旋盖 350ml，单只装 · 型号 1087658。装饮品时直立携带 ｜ 免费待核 VIP待核 参考319 ｜ https://wynnw-66.pospal.cn/m#/details/37494955
 - WEDGWOOD 喜上梅梢随行杯350ml-螺旋盖 350ml，单只装 · 型号 1087832。装饮品时直立携带 ｜ 免费待核 VIP待核 参考349 ｜ https://wynnw-66.pospal.cn/m#/details/37494956
-- WEDGWOOD 金粉年华蓝+漫游美境蓝随行杯350ml双杯礼盒 350ml×2只，含双杯礼盒 · 型号 1087657。装饮品时直立携带 ｜ 免费待核 VIP待核 参考638 ｜ https://wynnw-66.pospal.cn/m#/details/37494967
-- Wedgwood Gio 几何随行杯蓝350ml 350ml，单只装 · 型号 1088237。装饮品时直立携带。店主看重的是分寸。盒子小、品牌有辨识度，拿在手里轻松，朋友接过去也不用惦记回礼。礼盒、丝带和袋子要按这只确认。 ｜ 免费待核 VIP待核 参考319 ｜ https://wynnw-66.pospal.cn/m#/details/37494969
-- Wedgwood Gio 几何随行杯炭灰350ml 350ml，单只装 · 型号 1088239。装饮品时直立携带 ｜ 免费待核 VIP待核 参考319 ｜ https://wynnw-66.pospal.cn/m#/details/37494970
+- WEDGWOOD 金粉年华蓝+漫游美境蓝随行杯350ml双杯礼盒 350ml×2只，含双杯礼盒 · 型号 1087657。装饮品时直立携带。这款盖型待确认，不能凭同系列推断 ｜ 免费待核 VIP待核 参考638 ｜ https://wynnw-66.pospal.cn/m#/details/37494967
+- Wedgwood Gio 几何随行杯蓝350ml 350ml，单只装 · 型号 1088237。装饮品时直立携带。店主看重的是分寸。盒子小、品牌有辨识度，拿在手里轻松，朋友接过去也不用惦记回礼。礼盒、丝带和袋子要按这只确认。这款盖型待确认，不能凭同系列推断 ｜ 免费待核 VIP待核 参考319 ｜ https://wynnw-66.pospal.cn/m#/details/37494969
+- Wedgwood Gio 几何随行杯炭灰350ml 350ml，单只装 · 型号 1088239。装饮品时直立携带。这款盖型待确认，不能凭同系列推断 ｜ 免费待核 VIP待核 参考319 ｜ https://wynnw-66.pospal.cn/m#/details/37494970
 
 ## 茶、咖啡与杯碟
 
@@ -171,7 +171,7 @@
 - Dr.Vranjes馥意世 海岸之水无火藤条香薰1250ml ｜ 免费1661 VIP1598 参考1970 ｜ https://wynnw-66.pospal.cn/m#/details/32530639
 - Dr.Vranjes馥意世 生姜青柠无火藤条香薰 250ml ｜ 免费待核 VIP待核 参考610 ｜ https://wynnw-66.pospal.cn/m#/details/32530641
 - Dr.Vranjes馥意世 生姜青柠无火藤条香薰500ml ｜ 免费780 VIP750 参考930 ｜ https://wynnw-66.pospal.cn/m#/details/32530642
-- Dr.Vranjes馥意世 生姜青柠无火藤条香薰补充液500ml 生姜青柠，500ml ｜ 免费429 VIP389 参考725 ｜ https://wynnw-66.pospal.cn/m#/details/32530643
+- Dr.Vranjes馥意世 生姜青柠无火藤条香薰补充液500ml 生姜青柠，500ml。已有合适的瓶子再选这款，想直接摆放要另看整瓶 ｜ 免费429 VIP389 参考725 ｜ https://wynnw-66.pospal.cn/m#/details/32530643
 - Dr.Vranjes馥意世 红酒贵族无火藤条香薰500ml ｜ 免费928 VIP858 参考1100 ｜ https://wynnw-66.pospal.cn/m#/details/32530647
 - Dr.Vranjes馥意世 红酒贵族无火藤条香薰1250ml ｜ 免费1788 VIP1588 参考2340 ｜ https://wynnw-66.pospal.cn/m#/details/32530650
 - Dr.Vranjes馥意世 乌木贵族香薰喷雾100ml ｜ 免费429 VIP413 参考500 ｜ https://wynnw-66.pospal.cn/m#/details/32530651
@@ -358,7 +358,7 @@
 - Echolac 爱可乐 纯然 Mini 迷你双肩斜挎包 灰色 CKP2075.S；灰色；单件 · 尺寸约210×130×250mm · 容量约6L · 净重约0.6kg ｜ 免费479 VIP399 参考790 ｜ https://wynnw-66.pospal.cn/m#/details/37492140
 - Echolac 爱可乐 纯然 Mini 迷你双肩斜挎包 粉色 CKP2075.S；粉色；单件 · 尺寸约210×130×250mm · 容量约6L · 净重约0.6kg ｜ 免费479 VIP399 参考790 ｜ https://wynnw-66.pospal.cn/m#/details/37492141
 - Echolac 爱可乐 Active-X 旅行双肩包 米色 CKP2551-802；米色；单件 · 尺寸约360×200×500mm · 容量约32L · 净重约1.1kg ｜ 免费844 VIP744 参考1180 ｜ https://wynnw-66.pospal.cn/m#/details/37492145
-- Echolac 爱可乐 Active-X 自在出行双肩包 米色 CKP2551-803；米色；单件。朋友已经有箱子，工作日也能背的双肩包更用得上。先看他喜不喜欢米色。 ｜ 免费699 VIP599 参考980 ｜ https://wynnw-66.pospal.cn/m#/details/37492146
+- Echolac 爱可乐 Active-X 自在出行双肩包 米色 CKP2551-803；米色；单件。朋友已经有箱子，工作日也能背的双肩包更用得上。先看他喜不喜欢米色。这只米色包的尺寸、容量、净重和电脑隔层都待确认 ｜ 免费699 VIP599 参考980 ｜ https://wynnw-66.pospal.cn/m#/details/37492146
 - Echolac 爱可乐 轻盈通勤电脑双肩包 黑色 CKP2576；黑色；单件 · 尺寸约295×150×440mm · 容量约18L · 净重约0.9kg ｜ 免费639 VIP569 参考890 ｜ https://wynnw-66.pospal.cn/m#/details/37492148
 - Echolac 爱可乐 轻盈通勤电脑双肩包 黄色 CKP2576；黄色；单件 · 尺寸约295×150×440mm · 容量约18L · 净重约0.9kg ｜ 免费639 VIP569 参考890 ｜ https://wynnw-66.pospal.cn/m#/details/37492152
 
