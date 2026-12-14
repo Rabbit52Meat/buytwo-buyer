@@ -4,24 +4,24 @@
 
 BuyTwo 会员下单看免费会员价或有效 VIP 价。只把市场零售参考价用于比较。待确认的价格不可推算。折数只对比市场零售参考价。每条链接对应一款规格，查商品要连同整行一起读。
 
-[Ostuni COMO台灯 · 勃艮第 红](https://wynnw-66.pospal.cn/m#/details/32406950) ｜ 免费会员价659元（约8.2折），VIP价599元（约7.5折），市场零售参考价799元 ｜ 先把已有的小灯挪到常坐的角落试一晚。喜欢勃艮第红而且有摆放位置，再考虑这一盏。 ｜ 笔记 lamp
+Ostuni COMO台灯 · 勃艮第 红 ｜ 免费会员价659元（约8.2折），VIP价599元（约7.5折），市场零售参考价799元 ｜ 先把已有的小灯挪到常坐的角落试一晚。喜欢勃艮第红而且有摆放位置，再考虑这一盏。 ｜ 笔记 lamp ｜ https://wynnw-66.pospal.cn/m#/details/32406950
 
-[Ostuni COMO台灯 · 托斯卡纳 绿](https://wynnw-66.pospal.cn/m#/details/32406951) ｜ 免费会员价659元（约8.2折），VIP价599元（约7.5折），市场零售参考价799元
+Ostuni COMO台灯 · 托斯卡纳 绿 ｜ 免费会员价659元（约8.2折），VIP价599元（约7.5折），市场零售参考价799元 ｜ https://wynnw-66.pospal.cn/m#/details/32406951
 
-[Ostuni COMO台灯 · 腾格里沙漠 棕](https://wynnw-66.pospal.cn/m#/details/32406952) ｜ 免费会员价659元（约8.2折），VIP价599元（约7.5折），市场零售参考价799元
+Ostuni COMO台灯 · 腾格里沙漠 棕 ｜ 免费会员价659元（约8.2折），VIP价599元（约7.5折），市场零售参考价799元 ｜ https://wynnw-66.pospal.cn/m#/details/32406952
 
-[Ostuni COMO台灯 · 摩卡](https://wynnw-66.pospal.cn/m#/details/32406953) ｜ 免费会员价659元（约8.2折），VIP价599元（约7.5折），市场零售参考价799元
+Ostuni COMO台灯 · 摩卡 ｜ 免费会员价659元（约8.2折），VIP价599元（约7.5折），市场零售参考价799元 ｜ https://wynnw-66.pospal.cn/m#/details/32406953
 
-[Ostuni COMO台灯 · 阿尔卑斯雪山 灰](https://wynnw-66.pospal.cn/m#/details/32406954) ｜ 免费会员价659元（约8.2折），VIP价599元（约7.5折），市场零售参考价799元
+Ostuni COMO台灯 · 阿尔卑斯雪山 灰 ｜ 免费会员价659元（约8.2折），VIP价599元（约7.5折），市场零售参考价799元 ｜ https://wynnw-66.pospal.cn/m#/details/32406954
 
-[Ostuni COMO台灯 · 黑](https://wynnw-66.pospal.cn/m#/details/32406955) ｜ 免费会员价659元（约8.2折），VIP价599元（约7.5折），市场零售参考价799元
+Ostuni COMO台灯 · 黑 ｜ 免费会员价659元（约8.2折），VIP价599元（约7.5折），市场零售参考价799元 ｜ https://wynnw-66.pospal.cn/m#/details/32406955
 
-[The Moon Lamp 月灯](https://wynnw-66.pospal.cn/m#/details/32569314) ｜ 免费会员价待确认，VIP价599元（约7.1折），市场零售参考价840元
+The Moon Lamp 月灯 ｜ 免费会员价待确认，VIP价599元（约7.1折），市场零售参考价840元 ｜ https://wynnw-66.pospal.cn/m#/details/32569314
 
-[VIPP 530台灯 丹麦轻奢床头灯家用书桌简约北欧经典灯具 · 白色](https://wynnw-66.pospal.cn/m#/details/32890010) ｜ 免费会员价待确认，VIP价1399元（约3.6折），市场零售参考价3900元 ｜ 样品或样机，介意使用痕迹慎选
+VIPP 530台灯 丹麦轻奢床头灯家用书桌简约北欧经典灯具 · 白色 ｜ 免费会员价待确认，VIP价1399元（约3.6折），市场零售参考价3900元 ｜ 样品或样机，介意使用痕迹慎选 ｜ https://wynnw-66.pospal.cn/m#/details/32890010
 
-[VIPP 530台灯 丹麦轻奢床头灯家用书桌简约北欧经典灯具 · 黑色](https://wynnw-66.pospal.cn/m#/details/32890012) ｜ 免费会员价待确认，VIP价1399元（约3.6折），市场零售参考价3900元 ｜ 样品或样机，介意使用痕迹慎选
+VIPP 530台灯 丹麦轻奢床头灯家用书桌简约北欧经典灯具 · 黑色 ｜ 免费会员价待确认，VIP价1399元（约3.6折），市场零售参考价3900元 ｜ 样品或样机，介意使用痕迹慎选 ｜ https://wynnw-66.pospal.cn/m#/details/32890012
 
-[FLOS Chiara Floor 修女落地灯](https://wynnw-66.pospal.cn/m#/details/32838699) ｜ 免费会员价待确认，VIP价9999元（约4.2折），市场零售参考价23600元 ｜ 样品或样机，介意使用痕迹慎选
+FLOS Chiara Floor 修女落地灯 ｜ 免费会员价待确认，VIP价9999元（约4.2折），市场零售参考价23600元 ｜ 样品或样机，介意使用痕迹慎选 ｜ https://wynnw-66.pospal.cn/m#/details/32838699
 
-[Magis Big Will 餐桌（2.4m×1.1m）](https://wynnw-66.pospal.cn/m#/details/37121115) ｜ 免费会员价24900元（约6.4折），VIP价24500元（约6.3折），市场零售参考价39000元 ｜ 用过的样品，有使用痕迹
+Magis Big Will 餐桌（2.4m×1.1m） ｜ 免费会员价24900元（约6.4折），VIP价24500元（约6.3折），市场零售参考价39000元 ｜ 用过的样品，有使用痕迹 ｜ https://wynnw-66.pospal.cn/m#/details/37121115
