@@ -1,6 +1,6 @@
 # BuyTwo 私人买手 · 店内选品
 
-资料版本 dcb7fc672297 · 上海时间 2026-12-15 00:07 核对。价格仅适用于 2026-12-15 核对后至当天结束，过期不报数字。
+资料版本 f144b8aaa809 · 上海时间 2026-12-15 14:00 核对。价格仅适用于 2026-12-15 核对后至当天结束，过期不报数字。
 
 每一行是一款。免费是免费会员价，VIP 是已有 VIP 会员价，参考是市场零售参考价，单位为元。三档价格和行尾商城网址只属于这一行。报价、款名、型号、尺寸、颜色、包装和网址不能互相借用。待核项目请在微信小程序确认，不能按折数推算。实付比较用自己的会员价，送礼的价位参考平时的零售价。
 
@@ -298,12 +298,12 @@
 
 ## 灯与家具
 
-- Ostuni COMO台灯 勃艮第 红。先把已有的小灯挪到常坐的角落试一晚。喜欢勃艮第红而且有摆放位置，再考虑这一盏。 ｜ 免费659 VIP599 参考799 ｜ https://wynnw-66.pospal.cn/m#/details/32406950
-- Ostuni COMO台灯 托斯卡纳 绿 ｜ 免费659 VIP599 参考799 ｜ https://wynnw-66.pospal.cn/m#/details/32406951
-- Ostuni COMO台灯 腾格里沙漠 棕 ｜ 免费659 VIP599 参考799 ｜ https://wynnw-66.pospal.cn/m#/details/32406952
-- Ostuni COMO台灯 摩卡 ｜ 免费659 VIP599 参考799 ｜ https://wynnw-66.pospal.cn/m#/details/32406953
-- Ostuni COMO台灯 阿尔卑斯雪山 灰 ｜ 免费659 VIP599 参考799 ｜ https://wynnw-66.pospal.cn/m#/details/32406954
-- Ostuni COMO台灯 黑 ｜ 免费659 VIP599 参考799 ｜ https://wynnw-66.pospal.cn/m#/details/32406955
+- Ostuni COMO台灯 勃艮第 红。先把已有的小灯挪到常坐的角落试一晚。喜欢勃艮第红而且有摆放位置，再考虑这一盏。 ｜ 免费659 VIP599 参考790 ｜ https://wynnw-66.pospal.cn/m#/details/32406950
+- Ostuni COMO台灯 托斯卡纳 绿 ｜ 免费659 VIP599 参考790 ｜ https://wynnw-66.pospal.cn/m#/details/32406951
+- Ostuni COMO台灯 腾格里沙漠 棕 ｜ 免费659 VIP599 参考790 ｜ https://wynnw-66.pospal.cn/m#/details/32406952
+- Ostuni COMO台灯 摩卡 ｜ 免费659 VIP599 参考790 ｜ https://wynnw-66.pospal.cn/m#/details/32406953
+- Ostuni COMO台灯 阿尔卑斯雪山 灰 ｜ 免费659 VIP599 参考790 ｜ https://wynnw-66.pospal.cn/m#/details/32406954
+- Ostuni COMO台灯 黑 ｜ 免费659 VIP599 参考790 ｜ https://wynnw-66.pospal.cn/m#/details/32406955
 - The Moon Lamp 月灯 ｜ 免费待核 VIP599 参考840 ｜ https://wynnw-66.pospal.cn/m#/details/32569314
 - FLOS Chiara Floor 修女落地灯。样品或样机，介意使用痕迹慎选 ｜ 免费待核 VIP9999 参考23600 ｜ https://wynnw-66.pospal.cn/m#/details/32838699
 - VIPP 530台灯 丹麦轻奢床头灯家用书桌简约北欧经典灯具 白色。样品或样机，介意使用痕迹慎选 ｜ 免费待核 VIP1399 参考3900 ｜ https://wynnw-66.pospal.cn/m#/details/32890010
